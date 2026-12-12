@@ -6,6 +6,22 @@
 
 A constrained, multivariable Model Predictive Control (MPC) study of the two-axis Quanser AERO laboratory system. The project develops a nominal linear state-space plant with cross-axis actuator coupling, configures an MPC in MATLAB, and evaluates its response to simultaneous pitch and yaw output disturbances.
 
+## Technical Report
+
+The full technical report includes system modeling,
+state-space formulation, MPC configuration, constraint
+handling, controller tuning, and disturbance rejection
+simulation results.
+
+[**Read the Full Technical Report (PDF)**](docs/Quanser_AERO_MPC_Technical_Report.pdf)
+
+The report is available in PDF format for convenient
+viewing without MATLAB, including on mobile devices.
+
+For clarifications regarding simulation results and
+model limitations, see the [Technical Notes](docs/technical_notes.md).
+
+
 ## Results at a glance
 
 ![Input voltage and angular response of the simulated Quanser AERO plant](results/disturbance_response.png)
